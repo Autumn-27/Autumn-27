@@ -1,6 +1,8 @@
 - 👋 Hi, I’m @Autumn-27
 
 
+https://discord.gg/urk3FxhU8G
+
 
 ARTEX 安全声明
 

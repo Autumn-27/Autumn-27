@@ -1,9 +1,5 @@
 - 👋 Hi, I’m @Autumn-27
 
-
-https://discord.gg/urk3FxhU8G
-
-
 ARTEX 安全声明
 
 近期，注意到 ARTEX 工具被部分恶意行为者滥用，用于发起网络攻击。作为 ARTEX 的作者，我在此郑重声明：
@@ -19,6 +15,7 @@ ARTEX 安全声明
 ARTEX 作者
 2026年10月8日
 
+https://discord.gg/urk3FxhU8G
   
 🔗 **一些值得关注的仓库：**
 
